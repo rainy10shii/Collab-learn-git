@@ -3,7 +3,7 @@ print("Program Biodata Sederhana Menggunakan Python")
 print("============================================")
 
 nama = "Fatih Daffa Dhiya Ulhaq"
-hobi = "Optimasi (aka Oprek), Ngoding, Nggambar, Menikmati Alam"
+hobi = "Optimasi (aka Oprek), Ngoding, Nggambar, Menikmati Alam, Masak Random (Penting enak)"
 alamat = "Ds.Tanahsari Rt01/Rw02, Kec.Kebumen, Kab.Kebumen, Jawa Tengah, +62"
 kota = "El-Bumen (Kebumen)"
 
