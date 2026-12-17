@@ -5,7 +5,7 @@ print("============================================")
 nama = "Fatih Daffa Dhiya Ulhaq"
 hobi = "Optimasi (aka Oprek), Ngoding, Nggambar"
 alamat = "Ds.Tanahsari Rt01/Rw02, Kec.Kebumen, Kab.Kebumen, Jawa Tengah, +62"
-kota = "El-Bumen"
+kota = "El-Bumen (Kebumen)"
 
 print(f"Nama Lengkap    : {nama}")
 print(f"Alamat          : {alamat}\nKota            : {kota}")
